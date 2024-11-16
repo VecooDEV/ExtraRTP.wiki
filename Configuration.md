@@ -1,6 +1,7 @@
 ### Example config
 
 ```
+{
   "defaultWorld": "overworld", # Specifies the default dimension when randomly teleporting without arguments.
   "countAttemptsTeleport": 5, # Number of random teleport attempts. Specify a lower value to reduce the load, but the success rate will be reduced.
   "cooldownSecondTeleport": 60, # Cooldown the main team.
@@ -19,3 +20,4 @@
     "overworld": 256,
     "the_end": 256
   }
+}
